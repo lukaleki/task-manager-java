@@ -19,13 +19,13 @@ public class Project {
     private Long id;
 
     @Column(nullable = false, length = 100)
-    String name;
+    private String name;
 
     @Column(length = 300)
-    String description;
+    private String description;
 
     @Setter(AccessLevel.NONE)
     @Column(nullable = false, updatable = false)
     @CreationTimestamp
-    LocalDateTime createdAt;
+    private LocalDateTime createdAt;
 }
